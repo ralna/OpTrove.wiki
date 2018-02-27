@@ -1,4 +1,4 @@
-**OpTrove** is a source of optimization software, problems and tools that are available from members of the Computational Mathematics Group at the STFC-Rutherford Appleton Laboratory, and their collaborators.
+**OpTrove** is a source of open-source optimization software, problems and tools that are available from members of the Computational Mathematics Group at the STFC-Rutherford Appleton Laboratory, and their collaborators.
 To date this includes - 
 
 * [GALAHAD](https://github.com/ralna/GALAHAD), a library of modern Fortran modules for nonlinear optimization.
