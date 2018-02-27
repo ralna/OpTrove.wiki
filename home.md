@@ -22,3 +22,4 @@ We also maintain
 * [Maros-Meszaros](https://bitbucket.org/optrove/Maros-Meszaros), a set of quadratic programming examples by 
 Istvan Maros and Csaba Meszaros in Standard Input Format (SIF).
 
+**trove**, noun - a store of valuable or delightful things (Oxford English Dictionary).
